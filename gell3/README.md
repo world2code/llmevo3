@@ -1,4 +1,4 @@
-# Galaxy: GELL Implementation
+# GELL Implementation
 
 ## Overview
 This repository contains the reference implementation of the **Guided Evolutionary Language Learner (GELL)** framework, as described in the paper "On LLM Evolution: A Theoretical Framework for Stable and Autonomous Learning".
@@ -38,4 +38,5 @@ The simulation produces a 2x2 grid of plots (`gell_results.png`) illustrating ke
 4.  **Ablation Studies**: value of Novelty and Complexity rewards.
 
 ## License
+
 [License Information]
